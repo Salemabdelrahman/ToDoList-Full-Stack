@@ -1,0 +1,121 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\My_Projects\\ToDoList-Full-Stack\\Backend\\TodoList.Api\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D2AC9138-E14D-2646-9D5B-52BE040EE347}|TodoList.Api\\TodoList.Api.csproj|d:\\my_projects\\todolist-full-stack\\backend\\todolist.api\\todolist.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{D2AC9138-E14D-2646-9D5B-52BE040EE347}|TodoList.Api\\TodoList.Api.csproj|solutionrelative:todolist.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D2AC9138-E14D-2646-9D5B-52BE040EE347}|TodoList.Api\\TodoList.Api.csproj|d:\\my_projects\\todolist-full-stack\\backend\\todolist.api\\todolist.api\\interfaces\\iauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D2AC9138-E14D-2646-9D5B-52BE040EE347}|TodoList.Api\\TodoList.Api.csproj|solutionrelative:todolist.api\\interfaces\\iauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D2AC9138-E14D-2646-9D5B-52BE040EE347}|TodoList.Api\\TodoList.Api.csproj|d:\\my_projects\\todolist-full-stack\\backend\\todolist.api\\todolist.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D2AC9138-E14D-2646-9D5B-52BE040EE347}|TodoList.Api\\TodoList.Api.csproj|solutionrelative:todolist.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D2AC9138-E14D-2646-9D5B-52BE040EE347}|TodoList.Api\\TodoList.Api.csproj|d:\\my_projects\\todolist-full-stack\\backend\\todolist.api\\todolist.api\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D2AC9138-E14D-2646-9D5B-52BE040EE347}|TodoList.Api\\TodoList.Api.csproj|solutionrelative:todolist.api\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D2AC9138-E14D-2646-9D5B-52BE040EE347}|TodoList.Api\\TodoList.Api.csproj|d:\\my_projects\\todolist-full-stack\\backend\\todolist.api\\todolist.api\\services\\authservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D2AC9138-E14D-2646-9D5B-52BE040EE347}|TodoList.Api\\TodoList.Api.csproj|solutionrelative:todolist.api\\services\\authservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c64b9c2-e352-428e-a56d-0ace190b99a6}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{40ea2e6b-2121-4bb8-a43e-c83c04b51041}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\My_Projects\\ToDoList-Full-Stack\\Backend\\TodoList.Api\\TodoList.Api\\appsettings.json",
+              "RelativeDocumentMoniker": "TodoList.Api\\appsettings.json",
+              "ToolTip": "D:\\My_Projects\\ToDoList-Full-Stack\\Backend\\TodoList.Api\\TodoList.Api\\appsettings.json",
+              "RelativeToolTip": "TodoList.Api\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-05-04T07:09:16.046Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "IAuthService.cs",
+              "DocumentMoniker": "D:\\My_Projects\\ToDoList-Full-Stack\\Backend\\TodoList.Api\\TodoList.Api\\Interfaces\\IAuthService.cs",
+              "RelativeDocumentMoniker": "TodoList.Api\\Interfaces\\IAuthService.cs",
+              "ToolTip": "D:\\My_Projects\\ToDoList-Full-Stack\\Backend\\TodoList.Api\\TodoList.Api\\Interfaces\\IAuthService.cs",
+              "RelativeToolTip": "TodoList.Api\\Interfaces\\IAuthService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-03T14:00:27.61Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AuthServices.cs",
+              "DocumentMoniker": "D:\\My_Projects\\ToDoList-Full-Stack\\Backend\\TodoList.Api\\TodoList.Api\\Services\\AuthServices.cs",
+              "RelativeDocumentMoniker": "TodoList.Api\\Services\\AuthServices.cs",
+              "ToolTip": "D:\\My_Projects\\ToDoList-Full-Stack\\Backend\\TodoList.Api\\TodoList.Api\\Services\\AuthServices.cs",
+              "RelativeToolTip": "TodoList.Api\\Services\\AuthServices.cs",
+              "ViewState": "AgIAAIgAAAAAAAAAAAAYwJwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-03T13:34:50.592Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "D:\\My_Projects\\ToDoList-Full-Stack\\Backend\\TodoList.Api\\TodoList.Api\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "TodoList.Api\\Controllers\\AuthController.cs",
+              "ToolTip": "D:\\My_Projects\\ToDoList-Full-Stack\\Backend\\TodoList.Api\\TodoList.Api\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "TodoList.Api\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAACkAAAAAAAAAAAAAwD4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-30T01:46:34.366Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\My_Projects\\ToDoList-Full-Stack\\Backend\\TodoList.Api\\TodoList.Api\\Program.cs",
+              "RelativeDocumentMoniker": "TodoList.Api\\Program.cs",
+              "ToolTip": "D:\\My_Projects\\ToDoList-Full-Stack\\Backend\\TodoList.Api\\TodoList.Api\\Program.cs",
+              "RelativeToolTip": "TodoList.Api\\Program.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAYwBsAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-28T08:54:05.457Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
